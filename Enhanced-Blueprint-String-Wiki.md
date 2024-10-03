@@ -1,6 +1,4 @@
-Welcome to the EnhancedBlueprintString wiki!
-
-# EnhancedBlueprintString
+# Enhanced Blueprint String
 
 ---
 
